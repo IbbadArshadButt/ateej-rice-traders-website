@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://ateej-rice-traders.vercel.app/sitemap.xml
